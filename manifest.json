@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Video Text Copier",
+  "version": "1.0",
+  "description": "Crop any part of a video or webpage to instantly copy text to your clipboard.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Copy Text from Screen"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [ "tesseract.min.js" ],
+      "matches": [ "<all_urls>" ]
+    }
+  ]
+}
